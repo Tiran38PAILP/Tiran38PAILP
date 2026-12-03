@@ -1,16 +1,45 @@
-## Hi there 👋
 
-<!--
-**Tiran38PAILP/Tiran38PAILP** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<h1 align="center">Hi 👋, I'm Iroshan Lakmal</h1>
 
-Here are some ideas to get you started:
+<h3 align="center">
+Computer Science Undergraduate | Backend Developer
+</h3>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<p align="center">
+  Passionate about building software solutions
+  and learning new technologies.
+</p>
+
+---
+
+### 👨‍💻 About Me
+
+- 🎓 Computer Science Undergraduate
+- 💻 Interested in Backend Development
+- 🚀 Building academic and personal projects
+- 🌱 Currently improving my software development skills
+- 📍 Sri Lanka
+
+### 🛠️ Technologies & Tools
+
+- Programming: Java, Python, JavaScript
+- Backend: Node.js, PHP
+- Database: MySQL
+- Tools: Git, GitHub, VS Code
+
+### 📂 Featured Projects
+
+- Sarasavi Library Management System
+- Auction Website
+- Daily Expense Tracker
+- Other Academic Projects
+
+### 📫 Connect With Me
+
+- GitHub: https://github.com/Tiran38PAILP
+
+---
+
+<p align="center">
+  <b>Thanks for visiting my profile!</b>
+</p>
